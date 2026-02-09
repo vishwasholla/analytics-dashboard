@@ -1,0 +1,10 @@
+{
+  "homepage": "https://github.com/vishwasholla/analytics-dashboard/",
+  "name": "analytics-dashboard",
+  "scripts": {
+    "deploy": "cd frontend && npm run build && cd .. && gh-pages -d frontend/dist"
+  },
+  "devDependencies": {
+    "gh-pages": "^6.3.0"
+  }
+}
